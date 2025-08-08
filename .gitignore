@@ -1,0 +1,18 @@
+# Build folders
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.sln
+*.vcxproj*
+*.user
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.log
+*.tmp
+*.swp
+*.DS_Store
